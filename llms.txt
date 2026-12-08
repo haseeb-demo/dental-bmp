@@ -1,0 +1,9 @@
+# /Dental BMP/
+
+Canonical Origin: https://haseeb-demo.github.io/dental-bmp
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/dental-bmp/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/dental-bmp/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/dental-bmp/robots.txt): Crawler rules and permissions.
